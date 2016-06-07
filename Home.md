@@ -1,6 +1,6 @@
 Welcome to the mysql_tutorials wiki!
 
-select gender, given_name, middle_name, family_name from person right join person_name ON person_name.person_id=person.person_id;
+* select gender, given_name, middle_name, family_name from person right join person_name ON person_name.person_id=person.person_id;
 
 select gender, given_name, middle_name, family_name from person inner join person_name  where person_name.person_id=person.person_id;
 
