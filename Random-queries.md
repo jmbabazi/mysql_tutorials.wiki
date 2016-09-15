@@ -1,0 +1,1 @@
+`select identifier as EMR_ID from patient_identifier`
