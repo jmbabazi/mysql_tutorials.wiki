@@ -4,4 +4,4 @@
 
 
 ### select one row without duplicate entries.
-`select DISTINCT patient_identifier.identifier as "EMR ID", obs.person_id from patient_identifier inner join obs on obs.person_id=patient_identifier.patient_id;`
+`select **DISTINCT** patient_identifier.identifier as "EMR ID", obs.person_id from patient_identifier inner join obs on obs.person_id=patient_identifier.patient_id;`
