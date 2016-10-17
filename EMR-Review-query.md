@@ -1,15 +1,15 @@
 **Review questions**
-EMR ID / Treatment ID
-Individual & Date of review
-Treatment start date
-Indications for New Drugs (Treatment Initiation Form)
-Past TB treatment (previously treated for DS TB?)
-Past TB treatment (previously treated for DR TB?)
-Start date of most recent past treatment
-Case definition (WHO registration group or previously treated group)
-Situation
-Start date of AML
-Have any drugs been stopped? 
+* EMR ID / Treatment ID
+* Individual & Date of review
+* Treatment start date
+* Indications for New Drugs (Treatment Initiation Form)
+* Past TB treatment (previously treated for DS TB?)
+* Past TB treatment (previously treated for DR TB?)
+* Start date of most recent past treatment
+* Case definition (WHO registration group or previously treated group)
+* Situation
+* Start date of AML
+* Have any drugs been stopped? 
 
 **sql query**
 
