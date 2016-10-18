@@ -90,13 +90,12 @@ SELECT GROUP_CONCAT(DISTINCT patient_identifier.identifier) AS 'EMR ID',  (SELEC
  AS 'SCHEDULED START DATE OF BDQ',  (SELECT MIN(CAST(scheduled_date  AS DATE)) from orders where (scheduled_date BETWEEN '2016-01-01 00:00:00' AND '2016-07-01 00:00:00') and
  orders.concept_id=1252 and orders.voided=0 and orders.patient_id=patient_identifier.patient_id)         
  AS 'SCHEDULED START DATE OF DLM'
- #(SELECT MIN(CAST(date_created  #AS DATE)) from orders where orders.concept_id=1251 and orders.voided=0 and orders.patient_id=patient_identifier.patient_id)         
- #AS 'DATE BDQ DATE WAS ENTERED INTO THE EMR',   (SELECT MIN(CAST(date_created  AS DATE)) 
- #from orders where orders.concept_id=1251 and orders.voided=0 and orders.patient_id=patient_identifier.patient_id)         
- #AS 'DATE DLM DATE WAS ENTERED INTO THE EMR'  
+ (SELECT MIN(CAST(date_created  #AS DATE)) from orders where orders.concept_id=1251 and orders.voided=0 and orders.patient_id=patient_identifier.patient_id)         
+ AS 'DATE BDQ DATE WAS ENTERED INTO THE EMR',   (SELECT MIN(CAST(date_created  AS DATE)) 
+ from orders where orders.concept_id=1251 and orders.voided=0 and orders.patient_id=patient_identifier.patient_id)         
+ AS 'DATE DLM DATE WAS ENTERED INTO THE EMR'  
  from orders   JOIN patient_identifier on orders.patient_id=patient_identifier.patient_id   
  GROUP BY patient_identifier.identifier ORDER BY patient_identifier.identifier LIMIT 0, 1000;
-
 
 SELECT   p.patientProgramId        AS patientProgramId,  
  p.patient_id as patientID,   p.startDate AS startDate,   p.drugName      AS drugName FROM   
